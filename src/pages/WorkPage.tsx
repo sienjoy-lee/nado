@@ -8,6 +8,7 @@ import {
   type ProjectSummary,
 } from "../data/projects";
 import { useLocale } from "../i18n";
+import { assetUrl } from "../utils/asset";
 
 type FilterKey = "all" | ProjectCategory;
 
@@ -149,7 +150,7 @@ export default function WorkPage() {
               const cardContent = (
                 <>
                   <div className="exhibition-cover">
-                    <img src={coverSrc} alt={altText} loading="lazy" />
+                    <img src={assetUrl(coverSrc)} alt={altText} loading="lazy" />
                   </div>
                   <div className="exhibition-caption">
                     <div>
@@ -216,7 +217,7 @@ export default function WorkPage() {
                 <div className="index-row-inner">
                   <span className="index-no">{p.no}</span>
                   <div className="index-thumb">
-                    <img src={coverSrc} alt={altText} loading="lazy" />
+                    <img src={assetUrl(coverSrc)} alt={altText} loading="lazy" />
                   </div>
                   <div className="index-title-cell">
                     <h2>{p.title}</h2>
@@ -281,7 +282,7 @@ export default function WorkPage() {
           </div>
           {selected && (
             <img
-              src={selected.image}
+              src={assetUrl(selected.image)}
               alt={
                 isZh
                   ? `${selected.title} 品牌形象展示`

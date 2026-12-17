@@ -7,6 +7,7 @@ import SiteFooter from "../components/SiteFooter";
 import { caseStudies, type CaseImageItem } from "../data/caseStudies";
 import { projects } from "../data/projects";
 import { useLocale } from "../i18n";
+import { assetUrl } from "../utils/asset";
 
 function MultiLine({ lines }: { lines: string[] }) {
   return (
@@ -53,7 +54,7 @@ export default function CaseStudyPage() {
       if (!map.has(item.src)) {
         map.set(item.src, list.length);
         list.push({
-          src: item.src,
+          src: assetUrl(item.src),
           alt: pick(item.alt),
           caption: pick(item.alt),
         });
@@ -106,7 +107,7 @@ export default function CaseStudyPage() {
           }
         >
           <img
-            src={item.src}
+            src={assetUrl(item.src)}
             alt={altText}
             loading={priority ? "eager" : "lazy"}
             fetchPriority={priority ? "high" : undefined}
@@ -276,7 +277,7 @@ export default function CaseStudyPage() {
               }
             >
               <img
-                src={nextStudy.heroImage.src}
+                src={assetUrl(nextStudy.heroImage.src)}
                 alt={pick(nextStudy.heroImage.alt)}
                 loading="lazy"
               />

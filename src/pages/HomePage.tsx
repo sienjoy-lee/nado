@@ -4,6 +4,7 @@ import Reveal from "../components/Reveal";
 import SiteFooter from "../components/SiteFooter";
 import { projects } from "../data/projects";
 import { useLocale } from "../i18n";
+import { assetUrl } from "../utils/asset";
 
 export default function HomePage() {
   const { locale, pick } = useLocale();
@@ -81,7 +82,7 @@ export default function HomePage() {
               aria-label={isZh ? "查看 UBESS 完整案例" : "Explore UBESS monograph"}
             >
               <img
-                src="/work/ubess/hero-architecture-v2.jpg"
+                src={assetUrl("/work/ubess/hero-architecture-v2.jpg")}
                 alt={
                   isZh
                     ? "UBESS 建筑外立面品牌标识应用"
@@ -98,7 +99,7 @@ export default function HomePage() {
                   aria-label="UBESS wordmark"
                 >
                   <img
-                    src="/work/ubess/01.webp"
+                    src={assetUrl("/work/ubess/01.webp")}
                     alt={isZh ? "UBESS 标准字标" : "UBESS wordmark"}
                     loading="lazy"
                   />
@@ -134,7 +135,7 @@ export default function HomePage() {
                 aria-label="UBESS colour proposition"
               >
                 <img
-                  src="/work/ubess/06.webp"
+                  src={assetUrl("/work/ubess/06.webp")}
                   alt={
                     isZh
                       ? "UBESS 色彩与材质品牌主张"
@@ -180,7 +181,7 @@ export default function HomePage() {
                 aria-label={isZh ? "查看 PAIDO 完整案例" : "Explore PAIDO monograph"}
               >
                 <img
-                  src="/work/paido/104.webp"
+                  src={assetUrl("/work/paido/104.webp")}
                   alt={
                     isZh
                       ? "PAIDO 极简门窗展厅前厅形象墙"
@@ -246,7 +247,7 @@ export default function HomePage() {
                 aria-label="DELOSA geometric graphic system"
               >
                 <img
-                  src="/work/delosa/15.webp"
+                  src={assetUrl("/work/delosa/15.webp")}
                   alt={
                     isZh
                       ? "DELOSA 几何图形识别系统"
@@ -262,7 +263,7 @@ export default function HomePage() {
                   aria-label="DELOSA door hardware application"
                 >
                   <img
-                    src="/work/delosa/16.webp"
+                    src={assetUrl("/work/delosa/16.webp")}
                     alt={
                       isZh
                         ? "DELOSA 门窗五金细节应用"
@@ -277,7 +278,7 @@ export default function HomePage() {
                   aria-label="DELOSA printed brand materials"
                 >
                   <img
-                    src="/work/delosa/24.webp"
+                    src={assetUrl("/work/delosa/24.webp")}
                     alt={
                       isZh
                         ? "DELOSA 品牌印刷物料"
@@ -329,7 +330,7 @@ export default function HomePage() {
                 >
                   <div className="teaser-thumb">
                     <img
-                      src={p.workCover ?? p.image}
+                      src={assetUrl(p.workCover ?? p.image)}
                       alt={p.title}
                       loading="lazy"
                     />

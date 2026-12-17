@@ -8,9 +8,12 @@ import HomePage from "./pages/HomePage";
 import WorkPage from "./pages/WorkPage";
 
 export default function App() {
+  const basename =
+    import.meta.env.BASE_URL.replace(/\/$/, "") || undefined;
+
   return (
     <LocaleProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={basename}>
         <ScrollToTop />
         <a className="skip-link" href="#main-content">
           Skip to content

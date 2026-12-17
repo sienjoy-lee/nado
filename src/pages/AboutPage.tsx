@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Reveal from "../components/Reveal";
 import SiteFooter from "../components/SiteFooter";
 import { useLocale } from "../i18n";
+import { assetUrl } from "../utils/asset";
 
 export default function AboutPage() {
   const { locale } = useLocale();
@@ -99,7 +100,7 @@ export default function AboutPage() {
         <Reveal as="section" className="studio-team-plate">
           <figure>
             <img
-              src="/about/team-placeholder.jpg"
+              src={assetUrl("/about/team-placeholder.jpg")}
               alt="Temporary placeholder for the NADU team photograph"
             />
           </figure>
@@ -304,7 +305,7 @@ export default function AboutPage() {
             <article>
               <figure className="member-photo portrait-one">
                 <img
-                  src="/about/leadership-placeholder.jpg"
+                  src={assetUrl("/about/leadership-placeholder.jpg")}
                   alt="Temporary portrait placeholder for Lee Travis"
                 />
               </figure>
@@ -322,7 +323,7 @@ export default function AboutPage() {
             <article>
               <figure className="member-photo portrait-two">
                 <img
-                  src="/about/leadership-placeholder.jpg"
+                  src={assetUrl("/about/leadership-placeholder.jpg")}
                   alt="Temporary portrait placeholder for a core team member"
                 />
               </figure>
@@ -337,7 +338,7 @@ export default function AboutPage() {
             <article>
               <figure className="member-photo portrait-three">
                 <img
-                  src="/about/leadership-placeholder.jpg"
+                  src={assetUrl("/about/leadership-placeholder.jpg")}
                   alt="Temporary portrait placeholder for a core team member"
                 />
               </figure>
