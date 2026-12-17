@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-locale="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NADU Brand Consultancy — Strategy &amp; Identity</title>
+    <meta
+      name="description"
+      content="A founder-led brand consultancy in Foshan, China. Strategy, identity and brand systems for ambitious businesses worldwide."
+    />
+    <meta property="og:title" content="NADU Brand Consultancy — Clarity First" />
+    <meta
+      property="og:description"
+      content="Brand strategy, identity and systems. Founder-led in Foshan, working worldwide."
+    />
+    <meta property="og:image" content="/nado/og-v3.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/nado/favicon.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("nadu_lang");
+          var lang = saved === "zh" || saved === "en" ? saved : null;
+          if (!lang) {
+            var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+            lang = nav.toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+          }
+          document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+          document.documentElement.dataset.locale = lang;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/nado/assets/index-rN5N6lbD.js"></script>
+    <link rel="stylesheet" crossorigin href="/nado/assets/index-B8LOiUmn.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
